@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExamGuard</string>
+    <string name="app_subtitle">Browser Pengaman Ujian Online</string>
+    <string name="hero_badge">SISTEM KEAMANAN UJIAN AKTIF</string>
+    <string name="hero_title">Ujian Aman &amp; Terkunci Penuh</string>
+    <string name="hero_description">Kunci layar otomatis, blokir tombol navigasi sistem, dan cegah perpindahan aplikasi selama tes berlangsung.</string>
+
+    <string name="section_exam_url">Alamat Portal Ujian</string>
+    <string name="hint_exam_url">Contoh: https://cbt.sekolah.sch.id</string>
+    <string name="label_student_name">Nama / Nomor Peserta (Opsional)</string>
+    <string name="hint_student_name">Contoh: Andi Pratama - 2026001</string>
+    <string name="btn_start_exam">Mulai Ujian Terkunci</string>
+    <string name="btn_try_simulation">Uji Coba Mode Simulasi Lokal</string>
+    <string name="btn_proctor_settings">Pengaturan Pengawas</string>
+    <string name="btn_save_portal">Simpan ke Daftar</string>
+
+    <string name="section_security_readiness">Status Proteksi Aktif</string>
+    <string name="section_saved_portals">Daftar Server Ujian</string>
+    <string name="empty_portals_title">Belum ada server tersimpan</string>
+    <string name="empty_portals_hint">Masukkan URL ujian di atas lalu ketuk tombol simpan untuk akses cepat.</string>
+
+    <string name="badge_pinning_on">Kunci Layar Aktif</string>
+    <string name="badge_pinning_off">Kunci Layar Nonaktif</string>
+    <string name="badge_nav_blocked">Navigasi Diblokir</string>
+    <string name="badge_anti_screenshot">Anti-Screenshot</string>
+    <string name="badge_domain_lock">Kunci Domain</string>
+
+    <string name="browser_status_locked">TERKUNCI</string>
+    <string name="browser_status_unlocked">TIDAK TERKUNCI</string>
+    <string name="browser_exit_button">Keluar</string>
+    <string name="browser_reload_desc">Muat ulang halaman ujian</string>
+    <string name="browser_lock_desc">Aktifkan kembali kunci layar</string>
+    <string name="browser_info_desc">Lihat log integritas ujian</string>
+
+    <string name="violation_overlay_title">PERINGATAN INTEGRITAS UJIAN</string>
+    <string name="violation_overlay_subtitle">Terdeteksi upaya meninggalkan sesi ujian terkunci. Aktivitas ini telah dicatat oleh sistem.</string>
+    <string name="violation_btn_relock">Kunci Layar &amp; Lanjutkan Ujian</string>
+    <string name="violation_btn_proctor_exit">Keluar dengan PIN Pengawas</string>
+
+    <string name="pin_dialog_exit_title">Verifikasi PIN Pengawas</string>
+    <string name="pin_dialog_exit_desc">Masukkan 6 digit PIN pengawas untuk membuka kunci layar dan mengakhiri sesi ujian.</string>
+    <string name="pin_dialog_settings_title">Akses Pengaturan Pengawas</string>
+    <string name="pin_dialog_settings_desc">Masukkan PIN pengawas untuk mengubah konfigurasi keamanan ujian.</string>
+    <string name="pin_error_wrong">PIN salah. Silakan hubungi pengawas ujian.</string>
+    <string name="pin_btn_cancel">Batal</string>
+    <string name="pin_btn_clear">Hapus</string>
+
+    <string name="settings_title">Pengaturan Pengawas</string>
+    <string name="settings_section_kiosk">Keamanan Kunci Layar &amp; Navigasi</string>
+    <string name="settings_section_browser">Pembatasan Browser Ujian</string>
+    <string name="settings_section_alert">Peringatan &amp; Waktu Ujian</string>
+    <string name="settings_section_pin">Keamanan PIN Pengawas</string>
+
+    <string name="summary_title">Laporan Integritas Ujian</string>
+    <string name="summary_clean_status">SESI BERSIH — TANPA PELANGGARAN</string>
+    <string name="summary_flagged_status">TERDETEKSI PELANGGARAN KEAMANAN</string>
+    <string name="summary_btn_home">Kembali ke Beranda</string>
+
+    <string name="error_invalid_url">Alamat URL tidak valid. Gunakan format https:// atau http://</string>
+    <string name="error_domain_blocked">Akses diblokir: Halaman berada di luar domain ujian yang diizinkan.</string>
+    <string name="error_external_app_blocked">Akses diblokir: Tidak diperbolehkan membuka aplikasi eksternal saat ujian.</string>
+    <string name="error_back_blocked">Tombol Kembali dinonaktifkan selama ujian berlangsung.</string>
+    <string name="cd_hero_banner">Ilustrasi perisai keamanan ExamGuard di atas tablet ujian</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_delete_portal">Hapus portal tersimpan</string>
+</resources>

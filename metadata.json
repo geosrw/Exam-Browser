@@ -1,0 +1,6 @@
+{
+  "name": "ExamGuard",
+  "description": "Aplikasi Exam Browser pengaman ujian online dengan fitur kunci layar, blokir tombol navigasi sistem, anti-screenshot, dan pantauan integritas ujian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
